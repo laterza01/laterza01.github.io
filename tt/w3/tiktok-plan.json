@@ -1,0 +1,52 @@
+[
+ {
+  "file": "2026-12-23_1600_neuro-holmes.mp4",
+  "date": "2026-12-23",
+  "time_rome": "16:00",
+  "caption": "Her arm shakes at rest, in posture and when she reaches. Here's where the damage is\n\nA 27-year-old woman developed a slow, coarse tremor of her right arm 3 months after a presumed stroke. It shows at rest, while holding a posture, and gets worse as she reaches. Her MRI shows a small cavity in the left thalamic-subthalamic region.\n\nHolmes tremor is a slow (＜4.5 Hz) tremor combining rest, postural and action components. It usually appears weeks to months (up to 2 years) after a lesion in the thalamus, midbrain or cerebellar pathways. It is thought to need combined damage to the cerebello-thalamo-cortical pathway and the nigrostriatal dopamine pathway.\n\nSources:\n- Video and MRI: Nag A, Ghosh R, Besra B, Sengupta P, Benito-León J. Holmes Tremor After a Postpartum Thalamic-Subthalamic Lesion. Tremor Other Hyperkinet Mov. 2026. doi:10.5334/tohm.1308. Reused under CC BY 4.0 (cropped, trimmed and captioned). Written informed consent was obtained from the patient, including for the identifiable video.\n- Background: Evolving Concepts in Our Understanding and Treatment of Holmes Tremor. Tremor Other Hyperkinet Mov. 2022. doi:10.5334/tohm.683 (CC BY 4.0).\n- Brain section photo: \"Human brain frontal (coronal) section\" by John A. Beal, PhD, Dept. of Cellular Biology & Anatomy, LSU Health Sciences Center Shreveport, via Wikimedia Commons, CC BY 2.5 (cropped, labels added).\n- Anatomical plate: Gray H. Anatomy of the Human Body, 1918, Fig. 717, public domain (cropped, labels added).\n- 3D anatomy: MASSP 2.0 younger atlas of subcortical structures (Bazin PL, Alkemade A, Miletic S, Forstmann BU; doi:10.21942/uva.27291963.v2; eLife 2020;9:e59430), CC BY 4.0, on the MNI152 2009c template (Fonov et al., NeuroImage 2011), via TemplateFlow. Lesion position in the 3D model is approximate; pathways are schematic.\n- Music: \"Beautiful Oblivion\" by Scott Buckley (scottbuckley.com.au), CC BY 4.0\n\nShared for medical education.\n\nMore clinical neurology, explained simply: https://neuro-digest.com\n\n#neurology #neuroanatomy #movementdisorders #meded",
+  "ai": false,
+  "answer": null,
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w3/2026-12-23_1600_neuro-holmes.mp4",
+  "answer_full": null
+ },
+ {
+  "file": "2026-12-23_1700_rs-opsoclono.mp4",
+  "date": "2026-12-23",
+  "time_rome": "17:00",
+  "caption": "Her eyes won't stop jumping\n\n24 years old. Two months of falls, double vision and slurred speech. Look at her eyes at rest: fast, chaotic bursts with no pause between them.\n\nWhat's the sign? Comment your answer. Answer in 24h.\n\nVideo: Verde ASSL, Rolim FPSR, Catunda AV, et al. Mov Disord Clin Pract. 2026. doi:10.1002/mdc3.70823. Video © the authors, reused under CC BY 4.0 (cropped, trimmed, captioned).\nThe authors report written consent for publication, including video material.\nShared for medical education.\n\nMore clinical neurology, explained simply: https://neuro-digest.com\n\nMusic: \"Signal To Noise (nomelody mix)\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).\n\n#neurology #neuroophthalmology #eyemovements #movementdisorders #neurologyeducation",
+  "ai": false,
+  "answer": "Answer: opsoclonus. Chaotic back-to-back saccades with no slow phase. Cause here: aquaporin-4 antibodies (NMOSD); it resolved after immunotherapy.",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w3/2026-12-23_1700_rs-opsoclono.mp4",
+  "answer_full": "Answer: opsoclonus. Conjugate, back-to-back saccades with no gap between them and no slow phase, which is what separates it from nystagmus. She also had myoclonus and ataxia (opsoclonus-myoclonus-ataxia). The cause was not a tumour or an infection: she had aquaporin-4 antibodies, so neuromyelitis optica spectrum disorder. After immunotherapy the eye movements had resolved by 15 weeks."
+ },
+ {
+  "file": "2026-12-23_1800_rs-eyelid-hook.mp4",
+  "date": "2026-12-23",
+  "time_rome": "18:00",
+  "caption": "She tries to open her eyes. They won't open\n\nShe has spinocerebellar ataxia type 3. Close your eyes tightly. Now open them. She tries, but the lids won't open.\n\nBlepharospasm, or something else? Comment your answer. Answer in 24h.\n\nVideo: Guimarães TG, Montanha LR, Freua F, et al. Tremor Other Hyperkinet Mov. 2022;12:1. doi:10.5334/tohm.677. Video © the authors, reused under CC BY 4.0 (cropped, trimmed, captioned).\nThe authors report written consent for videotaping and publication.\nShared for medical education.\n\nMore clinical neurology, explained simply: https://neuro-digest.com\n\nMusic: \"Life In Silico\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).\n\n#neurology #ataxia #neuroophthalmology #movementdisorders #neurologyeducation",
+  "ai": false,
+  "answer": "Answer: apraxia of eyelid opening. She can't start lid opening; it isn't forced closure. Seen in SCA3 and SCA2.",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w3/2026-12-23_1800_rs-eyelid-hook.mp4",
+  "answer_full": "Answer: apraxia of eyelid opening. She tries but cannot start the opening: an inability to initiate lid opening, not involuntary forced closure. She also had an asymmetric blepharospasm, worse on the right. Both are described in SCA3 and SCA2, so look at the eyelids in patients with ataxia."
+ },
+ {
+  "file": "2026-12-23_1900_rs-painful-legs-hook.mp4",
+  "date": "2026-12-23",
+  "time_rome": "19:00",
+  "caption": "Burning foot, toes that never stop\n\nShe's in her seventies. For five years, burning pain in the right foot, and the toes never stop moving: twisting, spreading, curling.\n\nWhat's the sign? Comment your answer. Answer in 24h.\n\nVideo: Umezawa G, Hasegawa T, Ikeda K, et al. Cureus 2023;15(2):e34763. doi:10.7759/cureus.34763. Video © the authors (cropped, trimmed, captioned).\nThe authors report written informed consent from the patient. Video reused under CC BY 3.0.\nShared for medical education.\n\nMore clinical neurology, explained simply: https://neuro-digest.com\n\nMusic: \"Machina\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).\n\n#neurology #movementdisorders #neuropathicpain #neurologyeducation #meded",
+  "ai": false,
+  "answer": "Answer: painful legs and moving toes syndrome, not restless legs. It improved two days after starting pramipexole.",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w3/2026-12-23_1900_rs-painful-legs-hook.mp4",
+  "answer_full": "Answer: painful legs and moving toes syndrome. Not restless legs: no urge to move and no evening worsening. Blood tests, CSF, MRI and nerve conduction studies were normal. Clonazepam failed; two days after pramipexole 0.25 mg at bedtime the movements had gone and the pain was much better."
+ },
+ {
+  "file": "2026-12-23_2000_eeg-muscolo.mp4",
+  "date": "2026-12-23",
+  "time_rome": "20:00",
+  "caption": "Brain or muscle? EEG quiz\n\nTen seconds of a real adult EEG, with very fast activity on some chains.\n\nA. Muscle artifact\nB. Fast epileptiform activity\n\nComment A or B. Answer in 24h.\n\nReal adult EEG, de-identified.\n\nPractise on more real EEGs at ClearEEG (best on a laptop): https://cleareeg.com\n\nMusic: \"Extrapolation\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).\n\n#EEG #EEGquiz #EEGartifacts #neurophysiology #neurology",
+  "ai": false,
+  "answer": "Answer: A, muscle artifact. Very fast, spiky activity that starts and stops abruptly without evolving.",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w3/2026-12-23_2000_eeg-muscolo.mp4",
+  "answer_full": "Answer: A, muscle artifact. Very fast, spiky, irregular activity over the frontotemporal chains that starts and stops abruptly without evolving. Fast epileptiform activity would have a field across neighbouring electrodes and would usually evolve in frequency and spread (Kane N et al. Clin Neurophysiol Pract 2017;2:170-185)."
+ }
+]
