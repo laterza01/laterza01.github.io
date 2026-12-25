@@ -1,0 +1,41 @@
+[
+ {
+  "file": "2026-12-25_1600_rs-occhi-torsione.mp4",
+  "date": "2026-12-25",
+  "time_rome": "16:00",
+  "caption": "Her eyes won't stay still\n\n56 years old. Sudden dizziness while reading before bed. Her eyes keep beating, even at rest. Watch the small vessels on the white of the eye.\n\nWhat's the sign? Comment your answer. Answer in 24h.\n\nVideo: Kimura M, et al. Medicine (Baltimore). 2025. doi:10.1097/MD.0000000000042064. Video © the authors, reused under CC BY 4.0 (cropped, trimmed, captioned).\nThe authors report written informed consent from the patient for publication of case details and images.\nShared for medical education.\n\nMore clinical neurology, explained simply: https://neuro-digest.com\n\nMusic: \"Luminance\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).\n\n#neurology #neuroophthalmology #eyemovements #dizziness #neurologyeducation",
+  "ai": false,
+  "key": "rs-occhi-torsione",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w5/2026-12-25_1600_rs-occhi-torsione.mp4",
+  "answer": "Answer: spontaneous torsional nystagmus at rest, not triggered by head position. MRI: small haemorrhage in the left dorsal pons."
+ },
+ {
+  "file": "2026-12-25_1800_rs-scatti-corpo.mp4",
+  "date": "2026-12-25",
+  "time_rome": "18:00",
+  "caption": "Her whole body keeps jerking\n\n81 years old. Sudden jerks in her arms and legs; two people help her sit. Watch her legs.\n\nWhat's the sign? Comment your answer. Answer in 24h.\n\nVideo: Meng C, et al. Medicine (Baltimore). 2026. doi:10.1097/MD.0000000000051387. Video © the authors, reused under CC BY 4.0 (cropped, trimmed, captioned).\nThe authors thank the patient and her family for consenting to publication.\nShared for medical education.\n\nMore clinical neurology, explained simply: https://neuro-digest.com\n\nMusic: \"Ephemera\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).\n\n#neurology #movementdisorders #neurologyeducation #medicine #neuroimmunology",
+  "ai": false,
+  "key": "rs-scatti-corpo",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w5/2026-12-25_1800_rs-scatti-corpo.mp4",
+  "answer": "Answer: severe generalized myoclonus, part of opsoclonus-myoclonus-ataxia syndrome. She improved after immunotherapy."
+ },
+ {
+  "file": "2026-12-25_1900_neuro-mielinolisi.mp4",
+  "date": "2026-12-25",
+  "time_rome": "19:00",
+  "caption": "Why is his smile stuck like this? #neuroanatomy\n\nA 42-year-old man developed a fixed grin (risus sardonicus), severe slurred speech, slow movements and hand dystonia. It started after his low sodium (122 mEq/L) was raised to 132 mEq/L within 24 hours. MRI showed damage in the centre of the pons and in both lentiform nuclei: osmotic demyelination syndrome. His symptoms barely responded to levodopa but improved markedly with pramipexole, a dopamine agonist (later stopped because of compulsive behaviour).\nThis is why low sodium is corrected slowly.\n\nSources\n- Video and MRI: Han et al. Dramatic Response to Pramipexole in Delayed-Onset Parkinsonism from Osmotic Demyelinating Syndrome. Tremor Other Hyperkinet Mov. 2020;10:26. doi:10.5334/tohm.66 (CC BY 4.0, informed consent stated in the article)\n- Brain photo: John A Beal, LSU Health Sciences Center Shreveport, Wikimedia Commons (CC BY 2.5)\n- Gray's Anatomy (1918), fig. 705 (public domain)\n- 3D: MASSP 2.0 atlas, Bazin et al., doi:10.21942/uva.27291963.v2 (CC BY 4.0); the pons and the lesion in the 3D model are schematic\n- Music: \"Aurora\" by Scott Buckley (scottbuckley.com.au), CC BY 4.0\n\nEducational content, not medical advice.\n\nMore clinical neurology, explained simply: https://neuro-digest.com\n\n#neurology #neuroanatomy #hyponatremia #medicalstudent #neuroscience",
+  "ai": false,
+  "key": "neuro-mielinolisi",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w5/2026-12-25_1900_neuro-mielinolisi.mp4"
+ },
+ {
+  "file": "2026-12-25_2000_eeg-masticazione.mp4",
+  "date": "2026-12-25",
+  "time_rome": "20:00",
+  "caption": "Seizure, or just chewing? EEG quiz\n\nTen seconds of a real adult EEG, with repeated bursts over both temples.\n\nA. Chewing artifact\nB. Rhythmic seizure activity\n\nComment A or B. Answer in 24h.\n\nReal adult EEG, de-identified.\n\nPractise on more real EEGs at ClearEEG (best on a laptop): https://cleareeg.com\n\nMusic: \"There Is A Place\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).\n\n#EEG #EEGquiz #epilepsy #neurophysiology #neurology",
+  "ai": false,
+  "key": "eeg-masticazione",
+  "url": "https://raw.githubusercontent.com/laterza01/laterza01.github.io/claude/project-thread-93w5ed/tt/w5/2026-12-25_2000_eeg-masticazione.mp4",
+  "answer": "Answer: A, chewing artifact. Fast muscle bursts over both temples with each bite, no evolution, brain rhythm unchanged."
+ }
+]
